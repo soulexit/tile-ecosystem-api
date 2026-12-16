@@ -17,20 +17,36 @@ Pick one accent for your app, or let the user pick. These are Candea's accents:
 | pink | `#F472D0` | | soft amber | `#FFCC80` |
 | | | | soft teal | `#80CBC4` |
 
+### Moods
+
+A mood is an accent made of a gradient. Tiles share one sweep of it across the start screen (each tile
+shows its own part of the gradient); titles, buttons and switches are drawn with it. Wherever one colour
+is needed (icons, notifications, a single control), use the **middle** colour.
+
+| Mood | Colours (top left → bottom right) | Single colour |
+|---|---|---|
+| warm | `#FFA000` → `#FF4E50` → `#C2185B` | `#FF4E50` |
+| cold | `#00C6FF` → `#2F6BFF` → `#6A3DE8` | `#2F6BFF` |
+| sunset | `#FDBB2D` → `#E94057` → `#8A2387` | `#E94057` |
+| aurora | `#00E0A1` → `#00A8C6` → `#3A4FD9` | `#00A8C6` |
+
+Draw the gradient diagonally (linear, from the top-left corner to the bottom-right) across the whole
+screen, not per tile.
+
 White text sits on every accent. On the soft accents check contrast for small text; use the normal
 (bold) weight below 14sp.
 
-## Three ways to choose the accent
+## Four ways to choose the accent
 
-1. **Fixed:** your brand's accent from the palette, the same everywhere.
-2. **Follow the phone's accent:** on Android 12 and later, read the system accent
-   (`android.R.color.system_accent1_500` or Compose's `dynamicDarkColorScheme(context).primary`) and use
-   it as your accent; on older phones fall back to your fixed accent.
-3. **User's choice:** a palette page in your settings, defaulting to 1 or 2.
+1. **Fixed:** your brand's accent (or mood) from the palette, the same everywhere.
+2. **Follow Candea:** on phones with Candea, read Candea's accent, mood, theme and view size (see
+   [Reading Candea's theme](06-reading-candeas-theme.md)) and update live when the user changes them.
+3. **Follow the phone's accent:** on Android 12 and later, read the system accent
+   (`android.R.color.system_accent1_500` or Compose's `dynamicDarkColorScheme(context).primary`).
+4. **User's choice:** a palette page in your settings.
 
-Following Candea's own accent setting directly is planned for TEA's API. Candea keeps its settings
-private to its own apps today; when it opens them, apps that choose option 2 will switch over without
-changes to their design.
+The recommended default is **2, then 3, then 1**: follow Candea when it's installed, else the phone's
+accent, else your fixed accent.
 
 ## Dark and light
 

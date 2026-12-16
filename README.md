@@ -25,15 +25,16 @@ direct tile API will follow; until then your app reaches Candea's tiles through 
 | [2. Tiles](docs/02-tiles.md) | Sizes, anatomy, labels, counts, backgrounds and timings |
 | [3. Categories](docs/03-categories.md) | 16 tile styles (messaging, news, people, media…), each with its own animation |
 | [4. Candea today](docs/04-candea-today.md) | What Candea already reads from your app to fill its tile |
-| [5. Accent and theme](docs/05-accent-and-theme.md) | The accent palette, dark and light, following the phone's accent |
+| [5. Accent and theme](docs/05-accent-and-theme.md) | All of Candea's accents and moods, dark and light, how to choose |
+| [6. Reading Candea's theme](docs/06-reading-candeas-theme.md) | Follow the user's Candea accent, mood, theme and view size live |
 | [Agent prompt](agent/PROMPT.md) | Paste into an AI coding agent: it asks you a few questions, then converts your app |
 
 ## Using the agent prompt
 
 1. Open your app's project in an AI coding agent (any agent that can read files and run commands).
 2. Paste the contents of [`agent/PROMPT.md`](agent/PROMPT.md).
-3. Answer its questions: which tile categories fit your app, your accent colour (or the phone's), dark or
-   light, and which screens to convert.
+3. Answer its questions: which tile categories fit your app, your accent (fixed, Candea's, the phone's or
+   the user's choice), dark or light, and which screens to convert.
 4. Review its changes; it builds the app and checks the rules in this guide before it finishes.
 
 ## Contributing
