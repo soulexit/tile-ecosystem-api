@@ -1,0 +1,5 @@
+<!-- Candea's Start button: a small start screen (one medium tile, two small, one wide). Drawn for
+     Candea; deliberately not four equal panes, which is Microsoft's Windows logo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M2,2h11v11h-11z M15,2h7v4.5h-7z M15,8.5h7v4.5h-7z M2,15h20v7h-20z" android:fillColor="#FFFFFFFF"/>
+</vector>

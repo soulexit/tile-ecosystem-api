@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lets apps see Candea's public theme row (content://candea.settings/theme) on Android 11+. -->
+    <queries>
+        <provider android:authorities="candea.settings" />
+    </queries>
+</manifest>

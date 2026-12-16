@@ -1,7 +1,8 @@
 # 6. Reading Candea's theme
 
-Candea shares its look with every app, so the whole phone stays on one theme: accent or mood, dark or
-light, view size (text and layout scale) and tile motion. Any app can read it; no permission is needed.
+Candea shares its look with every app, so the whole phone stays on one theme: the accent (plain or
+gradient), dark or light, view size (text and layout scale) and tile motion. Any app can read it; no
+permission is needed. Candea's other settings are private to its own apps.
 
 ## The theme row
 
@@ -10,9 +11,9 @@ light, view size (text and layout scale) and tile motion. Any app can read it; n
 | Column | Example | Meaning |
 |---|---|---|
 | `version` | `1` | Changes only if a column's meaning changes. New columns may be added at any time |
-| `accent` | `#0050EF` | The accent as `#RRGGBB`. With a mood, its middle colour |
-| `mood` | `sunset` | The mood's name (`warm`, `cold`, `sunset`, `aurora`), or empty for a plain accent |
-| `mood_colors` | `#FDBB2D,#E94057,#8A2387` | The mood's colours, top left to bottom right; empty without a mood |
+| `accent` | `#0050EF` | The accent as `#RRGGBB`. For a gradient accent, its middle colour |
+| `accent_name` | `cobalt` | The accent's name, as in [Accent and theme](05-accent-and-theme.md) (`soft teal`, `sunset`…) |
+| `accent_gradient` | `#FDBB2D,#E94057,#8A2387` | A gradient accent's colours, top left to bottom right; empty for a plain accent |
 | `theme` | `dark` | `dark` or `light`: the theme in effect now |
 | `theme_setting` | `follow_phone` | What the user chose: `dark`, `light` or `follow_phone` |
 | `scale` | `1.00` | Scale for text and layout: `0.85` (small), `1.00` (medium), `1.15` (large) |
@@ -37,7 +38,7 @@ On Android 11 and later, declare that your app looks for Candea's settings, in `
 ```kotlin
 data class CandeaLook(
     val accent: Int,            // ARGB
-    val moodColors: List<Int>,  // empty without a mood
+    val gradient: List<Int>,    // a gradient accent's colours; empty for a plain one
     val dark: Boolean,
     val scale: Float,
     val stillTiles: Boolean,
@@ -53,7 +54,7 @@ object CandeaLookReader {
             fun text(column: String) = c.getColumnIndex(column).takeIf { it >= 0 }?.let { c.getString(it) }.orEmpty()
             CandeaLook(
                 accent = Color.parseColor(text("accent").ifEmpty { "#0050EF" }),
-                moodColors = text("mood_colors").split(',').filter { it.isNotBlank() }.map { Color.parseColor(it) },
+                gradient = text("accent_gradient").split(',').filter { it.isNotBlank() }.map { Color.parseColor(it) },
                 dark = text("theme") != "light",
                 scale = text("scale").toFloatOrNull() ?: 1f,
                 stillTiles = text("tile_motion") == "still",
@@ -84,11 +85,12 @@ in a `DisposableEffect`, and wrap your app's theme in it.
 
 ## Using the values
 
-- **Accent / mood:** your theme's accent. With mood colours, draw large accent areas (tiles, headers)
+- **Accent:** your theme's accent. For a gradient accent, draw large accent areas (tiles, headers)
   with a linear gradient from top left to bottom right across the screen; use `accent` for small things.
 - **Theme:** black or white background (see [Accent and theme](05-accent-and-theme.md)).
-- **Scale:** multiply your text sizes and spacing by it. In Compose, provide a `Density` with
-  `density * scale` and `fontScale * scale` around your content, as Candea's own apps do.
+- **Scale:** everything is drawn `scale` times its size (text, spacing, icons), as on a phone with a
+  bigger or smaller screen. In Compose, provide `Density(density * scale, fontScale)` around your
+  content, as Candea's own apps do (the TEA library's `CandeaTheme` does this for you).
 - **Tile motion:** with `still`, show live content without animation; with `slow`, double your animation
   delays.
 - **Font:** bundle Selawik (SIL Open Font License) to match Candea's text.

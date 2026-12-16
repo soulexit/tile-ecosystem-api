@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="candea_cancel">iptal</string>
+    <string name="candea_done">bitti</string>
+    <string name="candea_choose_date">tarih seçin</string>
+    <string name="candea_choose_time">saat seçin</string>
+    <string name="candea_am">öö</string>
+    <string name="candea_pm">ös</string>
+    <string name="candea_hide_labels">etiketleri gizle</string>
+    <string name="candea_show_labels">etiketleri göster</string>
+    <string name="candea_more">diğer</string>
+    <string name="candea_stop">durdur</string>
+    <string name="candea_play">çal</string>
+    <string name="candea_save">kaydet</string>
+    <string name="candea_folder_in_list">Bu listede zaten var.</string>
+    <string name="candea_no_subfolders">Burada klasör yok.</string>
+    <string name="candea_phone_storage">telefon belleği</string>
+    <string name="candea_format_bold">kalın</string>
+    <string name="candea_format_italic">italik</string>
+    <string name="candea_format_bullets">madde işaretli liste</string>
+    <string name="candea_format_numbers">numaralı liste</string>
+    <string name="candea_reminders_app_title">HATIRLATICILAR</string>
+    <string name="candea_remind_needs_title">candea hatırlatıcılar yüklensin mi?</string>
+    <string name="candea_remind_needs_message">Bana hatırlat, hatırlatmalarını bu telefonda olmayan Candea Hatırlatıcılar\'da tutar.</string>
+    <string name="candea_remind_get">yükle</string>
+    <string name="candea_remind_set">%1$s hatırlatılacak</string>
+    <string name="candea_remind_failed">Hatırlatma eklenemedi</string>
+    <string name="candea_remind_title">bana hatırlat</string>
+    <string name="candea_remind_added">hatırlatıcılara eklendi</string>
+    <string name="candea_remind_hour">bir saat sonra</string>
+    <string name="candea_remind_evening">bu akşam</string>
+    <string name="candea_remind_tomorrow_morning">yarın sabah</string>
+    <string name="candea_remind_tomorrow_evening">yarın akşam</string>
+    <string name="candea_remind_choose">gün ve saat seç</string>
+    <string name="candea_remind_tomorrow_at">yarın %1$s</string>
+    <string name="candea_choose_date_time">tarih+saat</string>
+    <string name="candea_date">tarih</string>
+    <string name="candea_time">saat</string>
+    <string name="candea_reply_title">yanıtla</string>
+    <string name="candea_reply_send">gönder</string>
+    <string name="candea_reply_placeholder">bir yanıt yazın</string>
+    <string name="candea_search_none">hiçbir şey bulunamadı</string>
+    <string name="candea_date_label">tarih:</string>
+    <string name="candea_time_label">saat:</string>
+    <string name="candea_today">bugün</string>
+    <string name="candea_tomorrow">yarın</string>
+</resources>

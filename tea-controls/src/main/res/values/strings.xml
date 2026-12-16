@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="candea_cancel">cancel</string>
+    <string name="candea_done">done</string>
+    <string name="candea_choose_date">choose date</string>
+    <string name="candea_choose_time">choose time</string>
+    <string name="candea_am">am</string>
+    <string name="candea_pm">pm</string>
+    <string name="candea_hide_labels">hide labels</string>
+    <string name="candea_show_labels">show labels</string>
+    <string name="candea_more">more</string>
+    <string name="candea_stop">stop</string>
+    <string name="candea_play">play</string>
+    <string name="candea_save">save</string>
+    <string name="candea_folder_in_list">Already in this list.</string>
+    <string name="candea_no_subfolders">No folders in here.</string>
+    <string name="candea_phone_storage">phone storage</string>
+    <string name="candea_format_bold">bold</string>
+    <string name="candea_format_italic">italic</string>
+    <string name="candea_format_bullets">bulleted list</string>
+    <string name="candea_format_numbers">numbered list</string>
+    <string name="candea_reminders_app_title">REMINDERS</string>
+    <string name="candea_remind_needs_title">get candea reminders?</string>
+    <string name="candea_remind_needs_message">Remind me keeps its reminders in Candea Reminders, which isn\'t on this phone.</string>
+    <string name="candea_remind_get">get it</string>
+    <string name="candea_remind_set">I\'ll remind you %1$s</string>
+    <string name="candea_remind_failed">Couldn\'t add the reminder</string>
+    <string name="candea_remind_title">remind me</string>
+    <string name="candea_remind_added">added to reminders</string>
+    <string name="candea_remind_hour">in an hour</string>
+    <string name="candea_remind_evening">this evening</string>
+    <string name="candea_remind_tomorrow_morning">tomorrow morning</string>
+    <string name="candea_remind_tomorrow_evening">tomorrow evening</string>
+    <string name="candea_remind_choose">choose a day and time</string>
+    <string name="candea_remind_tomorrow_at">tomorrow %1$s</string>
+    <string name="candea_choose_date_time">date+time</string>
+    <string name="candea_date">date</string>
+    <string name="candea_time">time</string>
+    <string name="candea_reply_title">reply</string>
+    <string name="candea_reply_send">send</string>
+    <string name="candea_reply_placeholder">type a reply</string>
+    <string name="candea_search_none">nothing found</string>
+    <string name="candea_date_label">date:</string>
+    <string name="candea_time_label">time:</string>
+    <string name="candea_today">today</string>
+    <string name="candea_tomorrow">tomorrow</string>
+</resources>

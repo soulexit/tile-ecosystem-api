@@ -11,9 +11,10 @@ that runs Candea.
 
 ## Status
 
-TEA is at an early stage. Today it is a **design guide and tile catalog**, plus an
-[AI agent prompt](agent/PROMPT.md) that brings an existing or new app into this style. A code library and a
-direct tile API will follow; until then your app reaches Candea's tiles through standard Android features
+TEA is at an early stage. Today it is a **design guide**, a **tile catalog**, a **Compose library** with
+Candea's own controls, theme and glyphs ([`tea-core`](tea-core), [`tea-controls`](tea-controls), and a
+[`sample`](sample) app), plus an [AI agent prompt](agent/PROMPT.md) that brings an existing or new app into
+this style. A direct tile API will follow; until then your app reaches Candea's tiles through standard Android features
 (notifications, media sessions, the calendar, the app icon), as described in
 [Candea today](docs/04-candea-today.md).
 
@@ -25,8 +26,10 @@ direct tile API will follow; until then your app reaches Candea's tiles through 
 | [2. Tiles](docs/02-tiles.md) | Sizes, anatomy, labels, counts, backgrounds and timings |
 | [3. Categories](docs/03-categories.md) | 16 tile styles (messaging, news, people, media…), each with its own animation |
 | [4. Candea today](docs/04-candea-today.md) | What Candea already reads from your app to fill its tile |
-| [5. Accent and theme](docs/05-accent-and-theme.md) | All of Candea's accents and moods, dark and light, how to choose |
-| [6. Reading Candea's theme](docs/06-reading-candeas-theme.md) | Follow the user's Candea accent, mood, theme and view size live |
+| [5. Accent and theme](docs/05-accent-and-theme.md) | All of Candea's accents (with previews), dark and light, how to choose |
+| [6. Reading Candea's theme](docs/06-reading-candeas-theme.md) | Follow the user's Candea accent, theme and view size live |
+| [7. Glyphs](docs/07-glyphs.md) | How Candea uses glyphs, every glyph, adding more |
+| [8. The TEA library](docs/08-library.md) | Candea's own controls, theme, glyphs and fonts, ready to use in Compose |
 | [Agent prompt](agent/PROMPT.md) | Paste into an AI coding agent: it asks you a few questions, then converts your app |
 
 ## Using the agent prompt

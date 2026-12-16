@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TEA Sample</string>
+    <string name="app_title">TEA SAMPLE</string>
+    <string name="page_controls">controls</string>
+    <string name="page_accent">accent</string>
+    <string name="button">save</string>
+    <string name="wifi">wi-fi</string>
+    <string name="remember">remember me</string>
+    <string name="volume">volume</string>
+    <string name="downloading">downloading</string>
+    <string name="waiting">waiting</string>
+    <string name="name_hint">your name</string>
+    <string name="size">size</string>
+    <string name="small">small</string>
+    <string name="medium">medium</string>
+    <string name="large">large</string>
+    <string name="delete_title">delete this?</string>
+    <string name="delete_message">It goes to the recycle bin.</string>
+    <string name="delete">delete</string>
+    <string name="following_candea">following Candea: %1$s</string>
+    <string name="not_following">Candea not found: the phone\'s accent</string>
+    <string name="add">add</string>
+</resources>
