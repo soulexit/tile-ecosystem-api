@@ -70,6 +70,59 @@ the phone's accent instead of Candea's; `darkTheme = true` keeps a screen dark.
 | Pictures | `CandeaPhotoViewer` (swipe through, zoom) |
 | Files and sounds | `CandeaFolderBrowserPage`, `CandeaSoundPickerPage` |
 
+## What they look like
+
+Dark on the left, light on the right; all in the user's accent.
+
+**Buttons:** `CandeaButton`, `compact = true` beside content.
+
+![Buttons](../images/controls/buttons.png)
+
+**Check boxes and toggle switches:** `CandeaCheckBox`, `CandeaToggleSwitch`.
+
+![Check boxes and toggle switches](../images/controls/checks.png)
+
+**Fields:** `CandeaTextField` (with a hint while empty), `CandeaPickerField` (opens a picker page).
+
+![Fields](../images/controls/fields.png)
+
+**Dropdown:** `CandeaDropdown`, closed and open in place.
+
+![Dropdown](../images/controls/dropdown.png)
+
+**Context menu:** `CandeaContextMenu`, unrolled under the item that was held.
+
+![Context menu](../images/controls/context-menu.png)
+
+**Rich text:** `CandeaRichTextField`, with its bold, italic and list buttons.
+
+![Rich text field](../images/controls/rich-text.png)
+
+**Levels and progress:** `CandeaLevelBar`, `CandeaProgressBar` (a fraction, then dots while waiting),
+`CandeaTimeline`.
+
+![Levels and progress](../images/controls/levels.png)
+
+**Pages:** `CandeaPage` with an app bar, `CandeaMessageBox`, `CandeaListPickerPage`, `CandeaDatePickerPage`.
+
+![Pages](../images/controls/pages-1.png)
+
+`CandeaTimePickerPage`, `CandeaLetterPicker`, `CandeaSearchPage`, `CandeaSoundPickerPage`.
+
+![More pages](../images/controls/pages-2.png)
+
+The same pages in the light theme:
+
+![Pages, light](../images/controls/pages-light.png)
+
+**Pivot:** `CandeaPivot`, swiping to the next page; titles slide along.
+
+![Pivot](../images/controls/pivot.png)
+
+**Panorama:** `CandeaPanorama`, the big title sliding slower than the sections.
+
+![Panorama](../images/controls/panorama.png)
+
 All text in the controls is translated into English and Turkish; add your languages in your app's
 `values-xx/strings.xml` with the same names to override them.
 
