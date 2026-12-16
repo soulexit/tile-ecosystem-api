@@ -27,7 +27,7 @@ import candea.core.CandeaTheme
 data class CandeaMenuItem(val label: String, val enabled: Boolean = true, val onClick: () -> Unit)
 
 /**
- * Windows Phone's long-press menu: a chrome strip of lowercase actions that unrolls downwards
+ * The classic long-press menu: a chrome strip of lowercase actions that unrolls downwards
  * under the item that was pressed. Put it right below that item; [visible] shows it.
  */
 @Composable

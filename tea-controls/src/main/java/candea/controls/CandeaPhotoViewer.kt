@@ -53,7 +53,7 @@ import candea.core.CandeaStatusBarHidden
 import candea.core.CandeaTheme
 
 /**
- * Pictures full screen, as Windows Phone's photo viewer showed them: swipe sideways for the next
+ * Pictures full screen, as the classic photo viewer showed them: swipe sideways for the next
  * or previous one, tap to hide or show the name and the app bar, pinch or double tap to zoom.
  * With [onTurn], two fingers turn a picture by quarter turns, which [onTurn] saves into it (see
  * [CandeaPictures.turn]). Always dark.

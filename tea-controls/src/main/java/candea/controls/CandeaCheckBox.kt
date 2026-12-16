@@ -20,7 +20,7 @@ import candea.core.CandeaIcons
 import candea.core.CandeaTheme
 
 /**
- * Windows Phone's check box: a square outline, filled with the accent and ticked when checked.
+ * The classic check box: a square outline, filled with the accent and ticked when checked.
  * The tap area is 48dp around the 26dp box, so it's easy to hit beside a list item's text.
  */
 @Composable

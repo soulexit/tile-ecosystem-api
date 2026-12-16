@@ -53,7 +53,7 @@ private const val WHEEL_COMPACT_VISIBLE_ITEMS = 3
 private const val LOOP_ROUNDS = 400
 
 /**
- * A Windows Phone scroll wheel: a column of square cells that snaps so one sits in the middle.
+ * A classic scroll wheel: a column of square cells that snaps so one sits in the middle.
  * [onSelected] reports the centred index as it changes. Draw each cell with [cell], usually
  * [CandeaWheelCell]. Put several side by side (each with `Modifier.weight(1f)`) for a picker.
  * A [looping] wheel goes round and round (after 23 comes 00); [onSelected] then gets how far it

@@ -29,6 +29,14 @@ WORDS = [
     (r"\bmoodText\b", "gradientText"),
     (r"\bmoods\b", "gradient accents"),
     (r"\bmood\b", "gradient accent"),
+    # TEA's public text doesn't name other companies' products.
+    (r"\bas Windows Phone's ", "as the classic "),
+    (r"\bWindows Phone's ", "The classic "),
+    (r"\bA Windows Phone ", "A classic "),
+    (r"\bas on Windows Phone\b", "as in the classic design"),
+    (r"\blike Windows Phone\b", "like the classic design"),
+    (r", not Windows' four panes", ""),
+    (r"\bMetro's\b", "the design's"),
 ]
 
 # Exact edits per file: (old, new). Each old text must be there.
@@ -48,6 +56,9 @@ def adapt(name: str, text: str, src: str) -> str:
         text = text.replace(old, new)
     for pattern, new in WORDS:
         text = re.sub(pattern, new, text)
+    leftover = re.search(r"Windows|Microsoft|Lumia|Metro|Zune", text)
+    if leftover:
+        sys.exit(f"{name}: names another company's product ({leftover.group(0)}); add a replacement to WORDS")
     package_end = text.index("\n") + 1
     return text[:package_end] + "\n" + HEADER.format(src=src) + text[package_end:]
 

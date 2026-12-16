@@ -80,7 +80,7 @@ internal fun candeaFieldTextStyle() = TextStyle(
     color = CandeaTheme.colors.fieldText,
 )
 
-/** A text field's box: light when idle, with an accent border when focused, as on Windows Phone. */
+/** A text field's box: light when idle, with an accent border when focused, as in the classic design. */
 @Composable
 internal fun Modifier.candeaFieldFrame(focused: Boolean): Modifier = this
     .background(if (focused) CandeaTheme.colors.fieldBackgroundFocused else CandeaTheme.colors.fieldBackground)

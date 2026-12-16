@@ -4,7 +4,7 @@ package candea.core
 
 import androidx.annotation.DrawableRes
 
-/** Icons from Fluent UI System Icons (MIT, see licenses/), except StartButton, drawn for Candea (a small start screen, not Windows' four panes). Tile and app icons are filled, actions are outlined. */
+/** Icons from Fluent UI System Icons (MIT, see licenses/), except StartButton, drawn for Candea (a small start screen). Tile and app icons are filled, actions are outlined. */
 object CandeaIcons {
     @DrawableRes val Phone = R.drawable.ic_candea_phone
     @DrawableRes val People = R.drawable.ic_candea_people

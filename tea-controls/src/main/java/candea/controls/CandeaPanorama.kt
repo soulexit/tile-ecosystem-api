@@ -46,7 +46,7 @@ private const val TITLE_RATE = 0.4f
 private const val SECTION_WIDTH = 0.86f
 
 /**
- * A Windows Phone panorama: one wide page with a huge [title] that slides slower than the
+ * A classic panorama: one wide page with a huge [title] that slides slower than the
  * content, and [sections] side by side, each with its own heading, the next one peeking in from
  * the right. It wraps around like a pivot, and the title glides back as the last section gives way
  * to the first. [section] draws section `index` below its heading. Shares [CandeaPivotState]
@@ -128,7 +128,7 @@ fun CandeaPanorama(
                     modifier = Modifier
                         .fillMaxSize()
                         .padding(top = if (compact) 48.dp else 92.dp),
-                    // Sections start at the top, as on Windows Phone.
+                    // Sections start at the top, as in the classic design.
                     verticalAlignment = Alignment.Top,
                 ) { pagerPage ->
                     val index = pagerPage % count

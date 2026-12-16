@@ -42,7 +42,7 @@ import candea.core.CandeaTheme
 import candea.core.CandeaFontFamily
 
 /**
- * Windows Phone's message box: a panel across the top of the screen with a title, a message
+ * The classic message box: a panel across the top of the screen with a title, a message
  * and two buttons (three with [otherLabel], between them), over a dimmed page. Tapping outside
  * or pressing back cancels. Draw it last in a `Box` so it covers the page. [content] goes under
  * the message, e.g. a text field for a new name.

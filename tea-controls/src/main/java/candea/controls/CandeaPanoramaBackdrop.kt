@@ -29,7 +29,7 @@ import kotlinx.coroutines.launch
 import candea.core.CandeaTheme
 
 /**
- * What shows behind a panorama: the app's own pictures, as on Windows Phone (an album's cover
+ * What shows behind a panorama: the app's own pictures, as in the classic design (an album's cover
  * behind Music, a photo behind Photos). Text stays readable over either.
  */
 @Immutable

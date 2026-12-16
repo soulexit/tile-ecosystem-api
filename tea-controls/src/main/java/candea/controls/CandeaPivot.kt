@@ -55,7 +55,7 @@ class CandeaPivotState internal constructor(
     /** The current page, 0 until [pageCount]. */
     val currentPage: Int get() = pager.currentPage % pageCount
 
-    /** Swipes forward to [page], wrapping around like Windows Phone. */
+    /** Swipes forward to [page], wrapping around like the classic design. */
     suspend fun animateToPage(page: Int) {
         val steps = (page - currentPage + pageCount) % pageCount
         pager.animateScrollToPage(pager.currentPage + steps)
@@ -76,7 +76,7 @@ fun rememberCandeaPivotState(pageCount: Int, initialPage: Int = 0): CandeaPivotS
 }
 
 /**
- * A Windows Phone pivot: small uppercase [appTitle], a row of large page [titles] with the
+ * A classic pivot: small uppercase [appTitle], a row of large page [titles] with the
  * current one first and the rest trailing off-screen, and swipeable pages that wrap around.
  * [page] draws page `index`; tapping a title jumps to it. An optional [header] sits between the
  * app title and the page titles (e.g. a big clock), and an optional [appBar] stays put while swiping.
@@ -139,7 +139,7 @@ fun CandeaPivot(
                 modifier = Modifier
                     .fillMaxWidth()
                     .weight(1f),
-                // Pages start at the top, as on Windows Phone (the pager centres them by default).
+                // Pages start at the top, as in the classic design (the pager centres them by default).
                 verticalAlignment = Alignment.Top,
             ) { pagerPage ->
                 ContentSlop { page(pagerPage % state.pageCount) }

@@ -23,7 +23,7 @@ import candea.core.CandeaFontFamily
 import candea.core.CandeaTheme
 
 /**
- * Windows Phone's list picker for a short list: a box showing the choice; a tap opens it in place,
+ * The classic list picker for a short list: a box showing the choice; a tap opens it in place,
  * listing every option with the chosen one in the accent colour, and a tap on one picks it and
  * closes the box again. For long lists use [CandeaPickerField] and [CandeaListPickerPage].
  */

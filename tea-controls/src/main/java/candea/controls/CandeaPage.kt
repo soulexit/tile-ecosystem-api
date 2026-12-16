@@ -101,7 +101,7 @@ private val LocalAppBarCollapse = compositionLocalOf { {} }
 
 /**
  * Bottom app bar: icon buttons; the ••• button reveals their labels and the [menu] items (lowercase
- * text actions, as Windows Phone's app bar menu). Put [CandeaAppBarButton]s in it.
+ * text actions, as the classic app bar menu). Put [CandeaAppBarButton]s in it.
  */
 @Composable
 fun CandeaAppBar(buttons: @Composable RowScope.() -> Unit, menu: List<CandeaMenuItem> = emptyList()) {
@@ -183,7 +183,7 @@ fun CandeaAppBarButton(icon: Int, label: String, enabled: Boolean = true, onClic
         Box(
             modifier = Modifier
                 .size(34.dp)
-                // App bar buttons are Metro's one round thing. candea-check: allow rounded-corners
+                // App bar buttons are the design's one round thing. candea-check: allow rounded-corners
                 .border(2.dp, CandeaTheme.colors.textPrimary, CircleShape),
             contentAlignment = Alignment.Center,
         ) {

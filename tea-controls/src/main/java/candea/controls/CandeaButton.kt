@@ -23,7 +23,7 @@ import candea.core.CandeaFontFamily
 import candea.core.CandeaTheme
 
 /**
- * Windows Phone's button: a square-cornered outline with a lowercase label; it fills with the
+ * The classic button: a square-cornered outline with a lowercase label; it fills with the
  * accent colour while pressed. Give it a width (e.g. `Modifier.weight(1f)`) to fill a row.
  */
 @Composable

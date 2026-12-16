@@ -22,7 +22,7 @@ import candea.core.CandeaTheme
 data class CandeaOption<T>(val label: String, val value: T)
 
 /**
- * Windows Phone's full-screen list picker: large lowercase choices, the selected one in the
+ * The classic full-screen list picker: large lowercase choices, the selected one in the
  * accent colour. Tapping a choice calls [onSelect] straight away (there's no done button).
  * Open it from a [CandeaPickerField] and handle back to close it.
  */
