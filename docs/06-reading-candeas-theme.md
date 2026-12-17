@@ -20,6 +20,7 @@ permission is needed. Candea's other settings are private to its own apps.
 | `view_size` | `medium` | `small`, `medium` or `large` |
 | `tile_motion` | `normal` | How tiles move: `normal`, `slow` or `still` (still: no animations) |
 | `font` | `Selawik` | Candea's typeface |
+| `clock` | `24h` | `24h` or `12h`: how Candea writes times now (the user's choice, or the region's) |
 
 Unknown columns may appear in later versions; read columns by name, never by position.
 
@@ -42,6 +43,7 @@ data class CandeaLook(
     val dark: Boolean,
     val scale: Float,
     val stillTiles: Boolean,
+    val clock24: Boolean?,      // null on Candea versions before the clock column
 )
 
 object CandeaLookReader {
@@ -58,6 +60,7 @@ object CandeaLookReader {
                 dark = text("theme") != "light",
                 scale = text("scale").toFloatOrNull() ?: 1f,
                 stillTiles = text("tile_motion") == "still",
+                clock24 = text("clock").takeIf { it.isNotEmpty() }?.let { it == "24h" },
             )
         }
     }.getOrNull()
@@ -93,6 +96,9 @@ in a `DisposableEffect`, and wrap your app's theme in it.
   content, as Candea's own apps do (the TEA library's `CandeaTheme` does this for you).
 - **Tile motion:** with `still`, show live content without animation; with `slow`, double your animation
   delays.
+- **Clock:** write times on your tiles and screens as `24h` (18:30) or `12h` (6:30 PM) says, so a tile
+  never disagrees with the clock beside it. If the column is missing (an older Candea), use
+  `DateFormat.is24HourFormat(context)`.
 - **Font:** bundle Selawik (SIL Open Font License) to match Candea's text.
 
 Reading the theme is read-only; apps can't change Candea's settings.

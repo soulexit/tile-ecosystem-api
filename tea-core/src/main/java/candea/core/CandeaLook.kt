@@ -36,7 +36,12 @@ data class CandeaLook(
     val scale: Float,
     /** "normal", "slow" or "still". */
     val tileMotion: String,
+    /** Times as 24-hour (18:30) or 12-hour (6:30 PM), as Candea writes them; null on a Candea without the clock column. */
+    val clock24: Boolean? = null,
 ) {
+    /** Whether to write times as 24-hour: Candea's choice, else the phone's. */
+    fun use24Hour(context: Context): Boolean = clock24 ?: android.text.format.DateFormat.is24HourFormat(context)
+
     /** Live tiles and moving backgrounds should stay still. */
     val stillTiles: Boolean get() = tileMotion == "still"
 
@@ -56,6 +61,7 @@ data class CandeaLook(
                     dark = text("theme") != "light",
                     scale = text("scale").toFloatOrNull() ?: 1f,
                     tileMotion = text("tile_motion").ifEmpty { "normal" },
+                    clock24 = text("clock").takeIf { it.isNotEmpty() }?.let { it == "24h" },
                 )
             }
         }.getOrNull()

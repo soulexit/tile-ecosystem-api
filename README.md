@@ -3,11 +3,13 @@
 TEA helps you build Android apps in Candea's style: bold typography, flat colour and live tiles that show
 what's new without opening the app. It is open source under the [Apache License 2.0](LICENSE).
 
-Candea is a launcher and set of apps built around live tiles. TEA describes how
-those tiles look and move, which kinds of tiles exist, and how your app can light up its tile on a phone
-that runs Candea.
+Candea is a launcher and set of apps built around live tiles ([candea.xyz](https://candea.xyz)). TEA
+describes how those tiles look and move, which kinds of tiles exist, and how your app can light up its tile
+on a phone that runs Candea.
 
-![Messaging tiles](images/categories/messaging.png)
+![Candea on a phone: start, lock screen, people and messaging](images/phone/candea-on-a-phone.jpg)
+
+*Candea on a phone, with sample content: start, lock screen, people and messaging.*
 
 ## Status
 
@@ -27,7 +29,7 @@ this style. A direct tile API will follow; until then your app reaches Candea's 
 | [3. Categories](docs/03-categories.md) | 16 tile styles (messaging, news, people, media…), each with its own animation |
 | [4. Candea today](docs/04-candea-today.md) | What Candea already reads from your app to fill its tile |
 | [5. Accent and theme](docs/05-accent-and-theme.md) | All of Candea's accents (with previews), dark and light, how to choose |
-| [6. Reading Candea's theme](docs/06-reading-candeas-theme.md) | Follow the user's Candea accent, theme and view size live |
+| [6. Reading Candea's theme](docs/06-reading-candeas-theme.md) | Follow the user's Candea accent, theme, view size and 12/24-hour clock live |
 | [7. Glyphs](docs/07-glyphs.md) | How Candea uses glyphs, every glyph, adding more |
 | [8. The TEA library](docs/08-library.md) | Candea's own controls, theme, glyphs and fonts, ready to use in Compose |
 | [9. What you can build](docs/09-what-you-can-build.md) | Example apps made only from the controls: car mode, health, smart home, finance, social |

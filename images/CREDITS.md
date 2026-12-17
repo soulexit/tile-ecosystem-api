@@ -11,3 +11,6 @@ people shown don't endorse TEA or any app. Everything else is drawn by Candea's 
 | Album art | 18005167 |
 
 Each number opens at `https://www.pexels.com/photo/<number>/`.
+
+`phone/candea-on-a-phone.jpg` is a capture of Candea's own screens filled with sample content: the people,
+messages and places are made up, and the photos on the tiles and the lock screen are from Pexels as above.
