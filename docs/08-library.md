@@ -123,6 +123,9 @@ The same pages in the light theme:
 
 ![Panorama](../images/controls/panorama.png)
 
+For whole apps made from these controls (car mode, health, smart home, finance, social), see
+[What you can build](09-what-you-can-build.md).
+
 All text in the controls is translated into English and Turkish; add your languages in your app's
 `values-xx/strings.xml` with the same names to override them.
 

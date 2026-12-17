@@ -30,6 +30,7 @@ this style. A direct tile API will follow; until then your app reaches Candea's 
 | [6. Reading Candea's theme](docs/06-reading-candeas-theme.md) | Follow the user's Candea accent, theme and view size live |
 | [7. Glyphs](docs/07-glyphs.md) | How Candea uses glyphs, every glyph, adding more |
 | [8. The TEA library](docs/08-library.md) | Candea's own controls, theme, glyphs and fonts, ready to use in Compose |
+| [9. What you can build](docs/09-what-you-can-build.md) | Example apps made only from the controls: car mode, health, smart home, finance, social |
 | [Agent prompt](agent/PROMPT.md) | Paste into an AI coding agent: it asks you a few questions, then converts your app |
 
 ## Using the agent prompt
